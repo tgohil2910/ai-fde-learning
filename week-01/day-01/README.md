@@ -12,6 +12,7 @@
 - `ex2.py`: Dynamic variable reassignment (`data` bound to `int`, `str`, `list`) and `type()` checks
 - `ex3.py`: Dynamic function behavior (`process_data` tested with `int`, `str`, and `list`)
 - `day1_python_basics.py`: Practical assignment covering student variables (`student_name`, `department`, `semester`, `activity_points`), dynamic reassignment (`type()`), and `calculate_total` tested with `int`, `float`, and incompatible types
+- `type_hints.py`: Type annotations (`float`, `dict[str, str | int]`, `str | None`, `object`), runtime validation (`ValueError` when `total_marks <= 0`), and `isinstance()` checks (`bool` before `int`)
 
 ## Run Locally
 ```bash
@@ -21,4 +22,5 @@ python week-01/day-01/ex1.py
 python week-01/day-01/ex2.py
 python week-01/day-01/ex3.py
 python week-01/day-01/day1_python_basics.py
+python week-01/day-01/type_hints.py
 ```

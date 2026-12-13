@@ -3,6 +3,9 @@
 
 # 1. Function with proper type annotations
 def calculate_percentage(obtained_marks: float, total_marks: float) -> float:
+    # Runtime validation: type hints check types, not business rules like > 0
+    if total_marks <= 0:
+        raise ValueError("Total marks must be greater than zero")
     return (obtained_marks / total_marks) * 100
 
 
@@ -39,6 +42,12 @@ def classify_value(item: object) -> str:
 if __name__ == "__main__":
     pct = calculate_percentage(85.0, 100.0)
     print(f"Percentage: {pct:.2f}%")
+
+    for invalid_total in (0.0, -10.0):
+        try:
+            calculate_percentage(85.0, invalid_total)
+        except ValueError as exc:
+            print(f"ValueError for total_marks={invalid_total}: {exc}")
 
     student = get_student_details()
     print("Student details:", student)
