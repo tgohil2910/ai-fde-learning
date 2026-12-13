@@ -29,13 +29,15 @@ print_variable_types(
     [("activity_points", activity_points)],
 )
 
+def is_number(value: object) -> bool:
+    return type(value) in (int, float)
 
 # 4. Create a function that calculates the total of two numerical inputs
 def calculate_total(a: int | float, b: int | float) -> int | float:
-    if not isinstance(a, (int, float)):
+    if not is_number(a):
         raise TypeError("a must be a number")
 
-    if not isinstance(b, (int, float)):
+    if not is_number(b):
         raise TypeError("b must be a number")
 
     return a + b
