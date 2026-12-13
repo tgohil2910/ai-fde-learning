@@ -32,6 +32,12 @@ print_variable_types(
 
 # 4. Create a function that calculates the total of two numerical inputs
 def calculate_total(a: int | float, b: int | float) -> int | float:
+    if not isinstance(a, (int, float)):
+        raise TypeError("a must be a number")
+
+    if not isinstance(b, (int, float)):
+        raise TypeError("b must be a number")
+
     return a + b
 
 
