@@ -55,6 +55,8 @@ incompatible_cases = [
     ("45 points", 10),   # str + int -> TypeError
     ([1, 2], 5),         # list + int -> TypeError
     ({"pt": 10}, 5),     # dict + int -> TypeError
+    ("10", 20),
+    (True, 20)
 ]
 
 for first, second in incompatible_cases:
