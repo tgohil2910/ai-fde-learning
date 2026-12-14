@@ -15,6 +15,7 @@
 - `type_hints.py`: Type annotations (`float`, `dict[str, str | int]`, `str | None`, `object`), runtime validation (`ValueError` when `total_marks <= 0`), and `isinstance()` checks (`bool` before `int`)
 - `advanced_functions.py`: First-class functions, executing operations, and safely adding students with a non-shared list default
 - `scope_practice.py`: Global and nonlocal scope, LEGB lookup, and a stateful counter factory
+- `higher_order_functions.py`: Operation registries, marks processing with functional tools, function factories, and generic tool dispatch
 
 ## Run Locally
 ```bash
@@ -27,4 +28,5 @@ python week-01/day-01/day1_python_basics.py
 python week-01/day-01/type_hints.py
 python week-01/day-01/advanced_functions.py
 python week-01/day-01/scope_practice.py
+python week-01/day-01/higher_order_functions.py
 ```
