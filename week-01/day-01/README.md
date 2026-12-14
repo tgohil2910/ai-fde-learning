@@ -14,6 +14,7 @@
 - `day1_python_basics.py`: Practical assignment covering student variables (`student_name`, `department`, `semester`, `activity_points`), dynamic reassignment (`type()`), and `calculate_total` tested with `int`, `float`, and incompatible types
 - `type_hints.py`: Type annotations (`float`, `dict[str, str | int]`, `str | None`, `object`), runtime validation (`ValueError` when `total_marks <= 0`), and `isinstance()` checks (`bool` before `int`)
 - `advanced_functions.py`: First-class functions, executing operations, and safely adding students with a non-shared list default
+- `scope_practice.py`: Global and nonlocal scope, LEGB lookup, and a stateful counter factory
 
 ## Run Locally
 ```bash
@@ -25,4 +26,5 @@ python week-01/day-01/ex3.py
 python week-01/day-01/day1_python_basics.py
 python week-01/day-01/type_hints.py
 python week-01/day-01/advanced_functions.py
+python week-01/day-01/scope_practice.py
 ```
